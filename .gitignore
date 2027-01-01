@@ -1,0 +1,10 @@
+.planning/research/.cache/
+node_modules
+/.svelte-kit
+/build
+/review
+test-results
+playwright-report
+/static/island/*.png
+.DS_Store
+vite.config.ts.timestamp-*
