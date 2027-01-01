@@ -195,6 +195,21 @@ test('hiring: the team is paid for once, kept, and brings in coins', async ({ pa
 	expect(problems).toEqual([]);
 });
 
+test.describe('as an app', () => {
+	test.use({ serviceWorkers: 'allow' });
+	test('opens and plays without internet after one visit', async ({ page, context, browserName }) => {
+		test.skip(browserName !== 'chromium', 'Playwright can follow offline storage only in Chromium');
+		const problems = await begin(page);
+		await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined));
+		await context.setOffline(true);
+		await page.reload();
+		await button(page, W.start.en).click();
+		await serve(page, 1, 0, ['lime', 'soda']);
+		await expect(page.locator('.coins')).toContainText('12');
+		expect(problems).toEqual([]);
+	});
+});
+
 test.describe('with movement', () => {
 	test.use({ reducedMotion: 'no-preference' } as object);
 	test('the guest walks in, and can be served before arriving', async ({ page }) => {

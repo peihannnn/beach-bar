@@ -6,6 +6,8 @@ There are no timers and no wrong drinks. What you pour changes what they tell yo
 
 ![The bar at sunset](docs/sunset.webp)
 
+**Play: https://peihannnn.github.io/beach-bar/**
+
 ## What is in it
 
 - A season of 21 nights in three chapters, with three festivals, an ending shaped by what you poured, and a bar that stays open afterwards
@@ -14,6 +16,8 @@ There are no timers and no wrong drinks. What you pour changes what they tell yo
 - 13 decorations to buy and 7 people to hire, who walk about and do their jobs
 - Day, sunset and midnight, rain, mist and fireworks
 - Larger text, reduced motion, play by mouse, touch or keyboard, and a backup code for your bar
+
+On an Android phone, open the game in Chrome and choose **Install app** or **Add to Home screen**. It then opens full screen and works without internet.
 
 Progress is kept in your browser. There is no account and nothing is sent anywhere.
 

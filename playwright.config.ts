@@ -11,7 +11,8 @@ export default defineConfig({
 		{ name: 'chromium', use: { browserName: 'chromium' } },
 		{ name: 'webkit', use: { browserName: 'webkit' } }
 	],
-	use: { baseURL: url },
+	// Offline storage has a test of its own; elsewhere it would only slow the pages down.
+	use: { baseURL: url, serviceWorkers: 'block' },
 	webServer: {
 		command: 'npm run build && npx vite preview --port 4185 --strictPort --bypass-lock',
 		url,
